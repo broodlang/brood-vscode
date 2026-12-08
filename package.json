@@ -86,7 +86,7 @@
         "brood.lsp.path": {
           "type": "string",
           "default": "brood-lsp",
-          "description": "Path to the brood-lsp binary. Defaults to 'brood-lsp' on your PATH; point it at a build (e.g. ~/src/broodlang/brood/target/release/brood-lsp) during development."
+          "description": "Path to the brood-lsp binary. Defaults to 'brood-lsp' on your PATH; point it at a build (e.g. /data/src/broodlang/brood/target/release/brood-lsp) during development."
         },
         "brood.lsp.args": {
           "type": "array",

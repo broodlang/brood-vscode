@@ -38,7 +38,7 @@ grammar.
 ## Install (development)
 
 ```sh
-cd ~/src/broodlang/brood-vscode
+cd /data/src/broodlang/brood-vscode
 npm install
 npm run compile
 ```
@@ -56,7 +56,7 @@ code --install-extension brood-0.1.0.vsix
 | Setting | Default | Meaning |
 |---------|---------|---------|
 | `brood.lsp.enable` | `true` | Run the `brood-lsp` server. Set `false` for highlighting only. |
-| `brood.lsp.path` | `"brood-lsp"` | Path to the binary (e.g. `~/src/broodlang/brood/target/release/brood-lsp`). |
+| `brood.lsp.path` | `"brood-lsp"` | Path to the binary (e.g. `/data/src/broodlang/brood/target/release/brood-lsp`). |
 | `brood.lsp.args` | `[]` | Extra arguments passed to the server. |
 
 Command **Brood: Restart Language Server** (`brood.restartServer`) restarts the
@@ -84,7 +84,7 @@ serve Neovim/Helix/Zed/Emacs and GitHub.)
 `(special-forms)` (ADR-092), not hand-maintained — regenerate it from the brood repo:
 
 ```sh
-nest grammar > ~/src/broodlang/brood-vscode/syntaxes/brood.tmLanguage.json
+nest grammar > /data/src/broodlang/brood-vscode/syntaxes/brood.tmLanguage.json
 ```
 
 A new special form belongs in the kernel's `SPECIAL_FORMS`, after which every editor
